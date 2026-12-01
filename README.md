@@ -4,10 +4,24 @@ A standalone, browser-based editor for supported Scoopy FI BIN files. It require
 
 ## Open the editor
 
-- **GitHub Pages:** open the repository's Pages URL. The root [index.html](./index.html) redirects to the editor.
+- **GitHub Pages:** open the repository's Pages URL and select **Open the editor** on the home page.
 - **Local use:** open [Editor bin K25G-611.html](./Editor%20bin%20K25G-611.html) in a modern browser.
 
 If Pages is not enabled yet, a repository administrator can enable it under **Settings → Pages → Build and deployment**. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+
+## Google search visibility
+
+The site includes a descriptive home page, page titles and descriptions, canonical URLs, crawler access rules, and a sitemap. These help search engines understand and discover the project, but do not guarantee ranking or immediate indexing.
+
+After GitHub Pages is publicly available:
+
+1. In the repository's **About** section, use a clear description such as: *Browser-based Scoopy FI 2015 K25G-611 ECU BIN editor for ignition, fuel, TPS axis, and limiter maps.*
+2. Add relevant repository topics, for example: `scoopy-fi`, `ecu-remap`, `bin-editor`, `motorcycle`, and `github-pages`.
+3. Add the Pages URL as a property in [Google Search Console](https://search.google.com/search-console/) and complete Google's ownership verification.
+4. Submit the sitemap: `https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/sitemap.xml`.
+5. Use **URL Inspection** in Search Console to request indexing of the home page and editor page.
+
+Google decides when and whether to index pages. Public deployment and Search Console submission are prerequisites; indexing may take time.
 
 ## Load a BIN file
 

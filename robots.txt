@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/sitemap.xml

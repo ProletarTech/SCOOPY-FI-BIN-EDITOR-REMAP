@@ -3,10 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./Editor%20bin%20K25G-611.html">
-  <title>EDITOR REMAP SCOOPY FI 2015 K25G-611 MACH 3</title>
+  <meta name="description" content="Free browser-based Scoopy FI 2015 K25G-611 ECU BIN editor for ignition, fuel, TPS axis, and limiter maps. Edit compatible 256 KB BIN files locally.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scoopy FI BIN Editor Remap | 2015 K25G-611">
+  <meta property="og:description" content="A browser-based editor for Scoopy FI 2015 K25G-611 ignition, fuel, TPS axis, and limiter maps. BIN files stay in your browser.">
+  <meta property="og:url" content="https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/">
+  <meta name="twitter:card" content="summary">
+  <title>Scoopy FI BIN Editor Remap | 2015 K25G-611</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Scoopy FI BIN Editor Remap",
+      "url": "https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/",
+      "description": "Browser-based ECU BIN editor for compatible Scoopy FI 2015 K25G-611 ignition, fuel, TPS axis, and limiter maps.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any"
+    }
+  </script>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1430;--panel:#132142;--line:#34476d;--ink:#edf4ff;--mute:#b5c5df;--blue:#6fc4ef;--orange:#ef8b1c;font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(145deg,#09132e,#142850);color:var(--ink)}
+    header,main,footer{width:min(100% - 32px,960px);margin-inline:auto}
+    header{padding:24px 0 12px;font-size:13px;font-weight:800;letter-spacing:.13em;color:var(--blue)}
+    header span{color:var(--orange)}
+    main{padding:20px 0 48px}
+    .hero,.card{border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#17294f,#101d3c);box-shadow:0 16px 48px #0003}
+    .hero{padding:clamp(24px,6vw,56px);border-top:3px solid var(--orange)}
+    .eyebrow{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    h1{max-width:780px;margin:12px 0;font-size:clamp(30px,6vw,54px);line-height:1.08}
+    h2{margin:0 0 12px;font-size:22px}
+    p{margin:10px 0;color:var(--mute)}
+    .hero p{max-width:720px;font-size:18px}
+    .button{display:inline-block;margin:18px 0 4px;padding:12px 20px;border-radius:8px;background:var(--orange);color:#15213a;font-weight:800;text-decoration:none}
+    .button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+    .card{padding:20px}
+    .card h2{color:var(--blue)}
+    ul,ol{padding-left:22px;color:var(--mute)}
+    li{margin:7px 0}
+    code{color:#ffd18b}
+    a{color:var(--blue)}
+    footer{padding:0 0 28px;color:var(--mute);font-size:13px}
+    @media(max-width:680px){.cards{grid-template-columns:1fr}.hero p{font-size:16px}}
+  </style>
 </head>
 <body>
-  <p>Opening the editor. If you are not redirected, <a href="./Editor%20bin%20K25G-611.html">open it here</a>.</p>
+  <header>SCOOPY FI <span>BIN EDITOR</span></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ECU remap tool · 2015 K25G-611</div>
+      <h1>Scoopy FI BIN Editor Remap</h1>
+      <p>Edit compatible Scoopy FI 2015 K25G-611 ECU BIN maps for ignition, fuel, TPS, and RPM limiter values in a browser-based interface.</p>
+      <a class="button" href="./Editor%20bin%20K25G-611.html">Open the editor</a>
+      <p>No installation or account is required. BIN data is read and edited locally in your browser; the editor does not upload it.</p>
+    </section>
+    <div class="cards">
+      <section class="card">
+        <h2>Supported maps</h2>
+        <ul>
+          <li>Ignition 1 timing map.</li>
+          <li>Fuel 1 and Fuel 2 maps.</li>
+          <li>TPS axis and RPM limiter values.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Editing tools</h2>
+        <ul>
+          <li>Direct cell editing, multi-cell selection, and keyboard navigation.</li>
+          <li>Set, add, subtract, percentage, and smoothing operations with previews.</li>
+          <li>Undo, redo, stock comparison, heatmap, and 3D surface view.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>File compatibility</h2>
+        <p>Input must be exactly <strong>262,144 bytes (256 KB)</strong>. The editor checks for the expected identifier <code>SV850T06C121RV101</code>, but this warning alone cannot confirm compatibility.</p>
+      </section>
+    </div>
+    <section class="card" style="margin-top:18px">
+      <h2>How to use the editor</h2>
+      <ol>
+        <li>Open the editor and load a compatible 256 KB BIN file.</li>
+        <li>Choose Ignition 1, Fuel 1, Fuel 2, TPS Axis, or Limiter.</li>
+        <li>Select cells and edit values directly, or use a bulk operation and review its preview.</li>
+        <li>Download the edited copy, then validate the file and verify its checksum with suitable tools.</li>
+      </ol>
+      <p>The original file is not overwritten. Keep private or proprietary BIN files out of this public repository.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="./README.md">Detailed usage guide</a>
+    <span> · </span>
+    <a href="https://github.com/ProletarTech/SCOOPY-FI-BIN-EDITOR-REMAP">GitHub repository</a>
+  </footer>
 </body>
 </html>
