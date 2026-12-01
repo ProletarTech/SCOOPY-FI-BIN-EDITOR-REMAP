@@ -17,7 +17,7 @@ After GitHub Pages is publicly available:
 
 1. In the repository's **About** section, use a clear description such as: *Browser-based Scoopy FI 2015 K25G-611 ECU BIN editor for ignition, fuel, TPS axis, and limiter maps.*
 2. Add relevant repository topics, for example: `scoopy-fi`, `ecu-remap`, `bin-editor`, `motorcycle`, and `github-pages`.
-3. Add the Pages URL as a property in [Google Search Console](https://search.google.com/search-console/) and complete Google's ownership verification.
+3. Add the Pages URL as a property in [Google Search Console](https://search.google.com/search-console/). For HTML-file verification, upload the provided `google94a6c831103da616.html` to the published site root without renaming it, then use **Verify**. The expected verification URL is `https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/google94a6c831103da616.html`. Keep the file in the repository so Google can recheck ownership.
 4. Submit the sitemap: `https://proletartech.github.io/SCOOPY-FI-BIN-EDITOR-REMAP/sitemap.xml`.
 5. Use **URL Inspection** in Search Console to request indexing of the home page and editor page.
 
